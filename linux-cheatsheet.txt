@@ -1,0 +1,19 @@
+whoami
+ls
+touch
+touch a.txt b.txt c.txt //ak hi time mia 3 file bana sakty hia.
+nano
+nano file1.txt // kolo or leko dono kar sakty hai.
+cat
+cd ..
+cd ~
+ls -l
+hostname
+mkdir
+cp file1.text file2.txt
+mv file1.txt file2.text/file12.txt
+rm file1.txt
+echo "hi" > file1.txt ////is ke zarye ham old content ko remove kar ke new content add kary gy"
+echo "Asad" >> file.txt // is ke zarye old or new dono content add ho gii??
+grep "Asad" file.txt // word ko dondho
+
